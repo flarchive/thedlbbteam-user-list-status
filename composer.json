@@ -1,0 +1,30 @@
+{
+    "name": "dlbb/user-list-status",
+    "description": "Adds sortable Last Seen and Confirmed columns to the Flarum admin user list.",
+    "keywords": [
+        "flarum",
+        "admin",
+        "users"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "homepage": "https://github.com/thedlbbteam/user-list-status",
+    "support": {
+        "issues": "https://github.com/thedlbbteam/user-list-status/issues",
+        "source": "https://github.com/thedlbbteam/user-list-status"
+    },
+    "require": {
+        "flarum/core": "^2.0"
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "User List Status",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-user-check",
+                "color": "#fff",
+                "backgroundColor": "#4d698e"
+            }
+        }
+    }
+}

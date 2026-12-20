@@ -1,0 +1,9 @@
+dlbb-user-list-status:
+  admin:
+    columns:
+      last_seen: Last seen
+      never_seen: Never
+      confirmed: Confirmed
+      confirmed_yes: Email confirmed
+      confirmed_no: Email not confirmed
+      sort_by: "Sort by {column}"
